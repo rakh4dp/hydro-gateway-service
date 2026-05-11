@@ -72,9 +72,8 @@ Service A menerapkan rate limiting pada semua endpoint `/api/`:
 
 ## Daftar Endpoint
 
-Seluruh endpoint dipanggil melalui Service A di `http://localhost:4072`.
+Seluruh endpoint dipanggil melalui Service A di port 4072.
 
-### Klasifikasi Kondisi Air
 
 | Method | Endpoint           | Deskripsi                              |
 |--------|--------------------|----------------------------------------|
