@@ -31,7 +31,7 @@ exports.processClassification = async (req, res) => {
 
     } catch (error) {
         res.status(500).json({ 
-            error: "Gagal terhubung ke Service B",
+            error: "Gagal terhubung ke ML Service ",
             message: error.message 
         });
     }
