@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS hydro_db;
+USE hydro_db;
+
+CREATE TABLE IF NOT EXISTS monitoring_log (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    ph FLOAT NOT NULL,
+    lembap_udara FLOAT NOT NULL,
+    prediksi VARCHAR(50) NOT NULL,
+    nilai_confidence FLOAT DEFAULT 0.85,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
